@@ -1,1 +1,2 @@
 "now, this is the second text just for testing" 
+Fixed some issue in second text 
